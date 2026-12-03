@@ -1,0 +1,8 @@
+streamlit
+tensorflow-cpu>=2.16
+numpy
+pandas
+scikit-learn
+joblib
+pillow
+opencv-python-headless
